@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chromecaster"
+version = "0.1.0"
+description = "Low-latency Linux desktop mirroring to Google Cast devices using Cast Streaming"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+chromecaster = "chromecaster.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chromecaster*"]
